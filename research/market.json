@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T00:02:13+00:00",
+ "generated": "2026-12-02T08:55:57+00:00",
  "window": [
   "2024-11-01",
   "2026-11-30"
@@ -109,11 +109,11 @@
     ],
     [
      "202611",
-     24118
+     24885
     ]
    ],
-   "avg_monthly_12m": 29360,
-   "yoy": -0.393,
+   "avg_monthly_12m": 29424,
+   "yoy": -0.392,
    "peak_month": "202512",
    "akc_rank_2025": 1,
    "score": 0.544
@@ -221,11 +221,11 @@
     ],
     [
      "202611",
-     45459
+     46933
     ]
    ],
-   "avg_monthly_12m": 56611,
-   "yoy": -0.276,
+   "avg_monthly_12m": 56734,
+   "yoy": -0.275,
    "peak_month": "202601",
    "akc_rank_2025": 2,
    "score": 0.534
@@ -333,11 +333,11 @@
     ],
     [
      "202611",
-     55470
+     57295
     ]
    ],
-   "avg_monthly_12m": 62292,
-   "yoy": -0.227,
+   "avg_monthly_12m": 62444,
+   "yoy": -0.225,
    "peak_month": "202601",
    "akc_rank_2025": 3,
    "score": 0.458
@@ -445,11 +445,11 @@
     ],
     [
      "202611",
-     80667
+     83631
     ]
    ],
-   "avg_monthly_12m": 86589,
-   "yoy": -0.097,
+   "avg_monthly_12m": 86836,
+   "yoy": -0.094,
    "peak_month": "202607",
    "akc_rank_2025": 5,
    "score": 0.418
@@ -557,11 +557,11 @@
     ],
     [
      "202611",
-     53908
+     55539
     ]
    ],
-   "avg_monthly_12m": 63341,
-   "yoy": -0.281,
+   "avg_monthly_12m": 63476,
+   "yoy": -0.28,
    "peak_month": "202601",
    "akc_rank_2025": 4,
    "score": 0.4
@@ -669,11 +669,11 @@
     ],
     [
      "202611",
-     72447
+     74553
     ]
    ],
-   "avg_monthly_12m": 77569,
-   "yoy": -0.266,
+   "avg_monthly_12m": 77745,
+   "yoy": -0.264,
    "peak_month": "202601",
    "akc_rank_2025": null,
    "score": 0.313
@@ -781,11 +781,11 @@
     ],
     [
      "202611",
-     88211
+     91036
     ]
    ],
-   "avg_monthly_12m": 99129,
-   "yoy": -0.286,
+   "avg_monthly_12m": 99364,
+   "yoy": -0.284,
    "peak_month": "202601",
    "akc_rank_2025": 11,
    "score": 0.302
@@ -893,11 +893,11 @@
     ],
     [
      "202611",
-     39224
+     40380
     ]
    ],
-   "avg_monthly_12m": 56791,
-   "yoy": -0.233,
+   "avg_monthly_12m": 56887,
+   "yoy": -0.232,
    "peak_month": "202601",
    "akc_rank_2025": 8,
    "score": 0.268
@@ -1005,11 +1005,11 @@
     ],
     [
      "202611",
-     29406
+     30491
     ]
    ],
-   "avg_monthly_12m": 35169,
-   "yoy": -0.261,
+   "avg_monthly_12m": 35259,
+   "yoy": -0.259,
    "peak_month": "202601",
    "akc_rank_2025": 6,
    "score": 0.243
@@ -1117,11 +1117,11 @@
     ],
     [
      "202611",
-     32560
+     33570
     ]
    ],
-   "avg_monthly_12m": 36545,
-   "yoy": -0.193,
+   "avg_monthly_12m": 36629,
+   "yoy": -0.191,
    "peak_month": "202605",
    "akc_rank_2025": 7,
    "score": 0.229
@@ -1229,11 +1229,11 @@
     ],
     [
      "202611",
-     33297
+     34335
     ]
    ],
-   "avg_monthly_12m": 35555,
-   "yoy": -0.172,
+   "avg_monthly_12m": 35641,
+   "yoy": -0.17,
    "peak_month": "202609",
    "akc_rank_2025": null,
    "score": 0.212
@@ -1341,11 +1341,11 @@
     ],
     [
      "202611",
-     28390
+     29413
     ]
    ],
-   "avg_monthly_12m": 30741,
-   "yoy": -0.247,
+   "avg_monthly_12m": 30826,
+   "yoy": -0.245,
    "peak_month": "202608",
    "akc_rank_2025": null,
    "score": 0.197
@@ -1453,11 +1453,11 @@
     ],
     [
      "202611",
-     25432
+     26271
     ]
    ],
-   "avg_monthly_12m": 29684,
-   "yoy": -0.208,
+   "avg_monthly_12m": 29754,
+   "yoy": -0.206,
    "peak_month": "202601",
    "akc_rank_2025": null,
    "score": 0.193
@@ -1565,11 +1565,11 @@
     ],
     [
      "202611",
-     21609
+     22325
     ]
    ],
-   "avg_monthly_12m": 27503,
-   "yoy": -0.309,
+   "avg_monthly_12m": 27563,
+   "yoy": -0.308,
    "peak_month": "202601",
    "akc_rank_2025": 10,
    "score": 0.167
@@ -1677,11 +1677,11 @@
     ],
     [
      "202611",
-     27797
+     28692
     ]
    ],
-   "avg_monthly_12m": 31530,
-   "yoy": -0.249,
+   "avg_monthly_12m": 31604,
+   "yoy": -0.247,
    "peak_month": "202512",
    "akc_rank_2025": 12,
    "score": 0.163
@@ -1789,11 +1789,11 @@
     ],
     [
      "202611",
-     23860
+     24662
     ]
    ],
-   "avg_monthly_12m": 32584,
-   "yoy": -0.338,
+   "avg_monthly_12m": 32651,
+   "yoy": -0.337,
    "peak_month": "202601",
    "akc_rank_2025": 14,
    "score": 0.153
@@ -1901,11 +1901,11 @@
     ],
     [
      "202611",
-     40719
+     42063
     ]
    ],
-   "avg_monthly_12m": 46600,
-   "yoy": -0.202,
+   "avg_monthly_12m": 46712,
+   "yoy": -0.2,
    "peak_month": "202601",
    "akc_rank_2025": 21,
    "score": 0.15
@@ -2013,11 +2013,11 @@
     ],
     [
      "202611",
-     14197
+     14566
     ]
    ],
-   "avg_monthly_12m": 14894,
-   "yoy": -0.225,
+   "avg_monthly_12m": 14925,
+   "yoy": -0.223,
    "peak_month": "202512",
    "akc_rank_2025": 9,
    "score": 0.129
@@ -2125,11 +2125,11 @@
     ],
     [
      "202611",
-     17550
+     18165
     ]
    ],
-   "avg_monthly_12m": 20972,
-   "yoy": -0.353,
+   "avg_monthly_12m": 21023,
+   "yoy": -0.351,
    "peak_month": "202601",
    "akc_rank_2025": 13,
    "score": 0.128
@@ -2237,11 +2237,11 @@
     ],
     [
      "202611",
-     32770
+     33853
     ]
    ],
-   "avg_monthly_12m": 40602,
-   "yoy": -0.227,
+   "avg_monthly_12m": 40692,
+   "yoy": -0.225,
    "peak_month": "202601",
    "akc_rank_2025": 26,
    "score": 0.126
@@ -2349,11 +2349,11 @@
     ],
     [
      "202611",
-     21971
+     22663
     ]
    ],
-   "avg_monthly_12m": 24763,
-   "yoy": -0.262,
+   "avg_monthly_12m": 24821,
+   "yoy": -0.26,
    "peak_month": "202601",
    "akc_rank_2025": 30,
    "score": 0.091
@@ -2461,11 +2461,11 @@
     ],
     [
      "202611",
-     25626
+     26451
     ]
    ],
-   "avg_monthly_12m": 30139,
-   "yoy": -0.251,
+   "avg_monthly_12m": 30208,
+   "yoy": -0.249,
    "peak_month": "202601",
    "akc_rank_2025": 38,
    "score": 0.089
@@ -2573,11 +2573,11 @@
     ],
     [
      "202611",
-     10609
+     10949
     ]
    ],
-   "avg_monthly_12m": 12403,
-   "yoy": -0.21,
+   "avg_monthly_12m": 12431,
+   "yoy": -0.208,
    "peak_month": "202603",
    "akc_rank_2025": 16,
    "score": 0.088
@@ -2685,11 +2685,11 @@
     ],
     [
      "202611",
-     964
+     992
     ]
    ],
-   "avg_monthly_12m": 1138,
-   "yoy": 0.032,
+   "avg_monthly_12m": 1140,
+   "yoy": 0.034,
    "peak_month": "202609",
    "akc_rank_2025": 24,
    "score": 0.022
@@ -2797,11 +2797,11 @@
     ],
     [
      "202611",
-     265
+     278
     ]
    ],
-   "avg_monthly_12m": 274,
-   "yoy": -0.12,
+   "avg_monthly_12m": 275,
+   "yoy": -0.116,
    "peak_month": "202605",
    "akc_rank_2025": null,
    "score": 0.019
@@ -2911,11 +2911,11 @@
     ],
     [
      "202611",
-     104212
+     111450
     ]
    ],
-   "avg_monthly_12m": 91299,
-   "yoy": -0.302,
+   "avg_monthly_12m": 91902,
+   "yoy": -0.297,
    "peak_month": "202512"
   },
   {
@@ -3021,11 +3021,11 @@
     ],
     [
      "202611",
-     2724
+     2950
     ]
    ],
-   "avg_monthly_12m": 2007,
-   "yoy": -0.243,
+   "avg_monthly_12m": 2026,
+   "yoy": -0.236,
    "peak_month": "202512"
   },
   {
@@ -3131,11 +3131,11 @@
     ],
     [
      "202611",
-     421789
+     430884
     ]
    ],
-   "avg_monthly_12m": 66741,
-   "yoy": -0.436,
+   "avg_monthly_12m": 67499,
+   "yoy": -0.43,
    "peak_month": "202611"
   },
   {
@@ -3241,11 +3241,11 @@
     ],
     [
      "202611",
-     61363
+     67748
     ]
    ],
-   "avg_monthly_12m": 85585,
-   "yoy": -0.161,
+   "avg_monthly_12m": 86117,
+   "yoy": -0.156,
    "peak_month": "202512"
   },
   {
@@ -3351,11 +3351,11 @@
     ],
     [
      "202611",
-     9503
+     10055
     ]
    ],
-   "avg_monthly_12m": 44492,
-   "yoy": -0.001,
+   "avg_monthly_12m": 44538,
+   "yoy": 0.0,
    "peak_month": "202512"
   },
   {
@@ -3461,10 +3461,10 @@
     ],
     [
      "202611",
-     20814
+     21492
     ]
    ],
-   "avg_monthly_12m": 104407,
+   "avg_monthly_12m": 104464,
    "yoy": -0.354,
    "peak_month": "202602"
   },
@@ -3571,11 +3571,11 @@
     ],
     [
      "202611",
-     13408
+     14874
     ]
    ],
-   "avg_monthly_12m": 86047,
-   "yoy": -0.264,
+   "avg_monthly_12m": 86169,
+   "yoy": -0.263,
    "peak_month": "202605"
   },
   {
@@ -3681,10 +3681,10 @@
     ],
     [
      "202611",
-     13272
+     13511
     ]
    ],
-   "avg_monthly_12m": 69910,
+   "avg_monthly_12m": 69930,
    "yoy": -0.236,
    "peak_month": "202606"
   },
@@ -3791,11 +3791,11 @@
     ],
     [
      "202611",
-     235280
+     237125
     ]
    ],
-   "avg_monthly_12m": 117705,
-   "yoy": -0.214,
+   "avg_monthly_12m": 117859,
+   "yoy": -0.213,
    "peak_month": "202610"
   },
   {
@@ -3901,11 +3901,11 @@
     ],
     [
      "202611",
-     37
+     39
     ]
    ],
    "avg_monthly_12m": 65,
-   "yoy": -0.593,
+   "yoy": -0.592,
    "peak_month": "202605"
   }
  ],
@@ -4073,7 +4073,7 @@
    "price_basis": "economics.js POD variant price",
    "keyword": "valentine's day gift idea",
    "kind": "general",
-   "why": "Holidays & Occasions: 'Valentine's Day' ~104,407 Wikipedia views/mo (real interest proxy), season ratio 3 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
+   "why": "Holidays & Occasions: 'Valentine's Day' ~104,464 Wikipedia views/mo (real interest proxy), season ratio 3 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
    "brief": "Original illustrated Valentine's Day design with short witty phrase, cohesive house palette, gift-ready.",
    "prompt": "original flat illustration celebrating Valentine's Day, warm palette, clean composition, room for short phrase, no logos or trademarks",
    "sources": [
@@ -4090,7 +4090,7 @@
    "price_basis": "economics.js POD variant price",
    "keyword": "hanukkah gift idea",
    "kind": "general",
-   "why": "Holidays & Occasions: 'Hanukkah' ~85,585 Wikipedia views/mo (real interest proxy), season ratio 3 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
+   "why": "Holidays & Occasions: 'Hanukkah' ~86,117 Wikipedia views/mo (real interest proxy), season ratio 3 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
    "brief": "Original illustrated Hanukkah design with short witty phrase, cohesive house palette, gift-ready.",
    "prompt": "original flat illustration celebrating Hanukkah, warm palette, clean composition, room for short phrase, no logos or trademarks",
    "sources": [
@@ -4107,7 +4107,7 @@
    "price_basis": "economics.js POD variant price",
    "keyword": "kwanzaa gift idea",
    "kind": "general",
-   "why": "Holidays & Occasions: 'Kwanzaa' ~76,879 Wikipedia views/mo (real interest proxy), season ratio 3 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
+   "why": "Holidays & Occasions: 'Kwanzaa' ~77,121 Wikipedia views/mo (real interest proxy), season ratio 3 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
    "brief": "Original illustrated Kwanzaa design with short witty phrase, cohesive house palette, gift-ready.",
    "prompt": "original flat illustration celebrating Kwanzaa, warm palette, clean composition, room for short phrase, no logos or trademarks",
    "sources": [
@@ -4124,7 +4124,7 @@
    "price_basis": "economics.js POD variant price",
    "keyword": "christmas gift idea",
    "kind": "general",
-   "why": "Holidays & Occasions: 'Christmas' ~91,299 Wikipedia views/mo (real interest proxy), season ratio 2.53 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
+   "why": "Holidays & Occasions: 'Christmas' ~91,902 Wikipedia views/mo (real interest proxy), season ratio 2.52 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
    "brief": "Original illustrated Christmas design with short witty phrase, cohesive house palette, gift-ready.",
    "prompt": "original flat illustration celebrating Christmas, warm palette, clean composition, room for short phrase, no logos or trademarks",
    "sources": [
@@ -4141,7 +4141,7 @@
    "price_basis": "economics.js POD variant price",
    "keyword": "mardi gras gift idea",
    "kind": "general",
-   "why": "Holidays & Occasions: 'Mardi Gras' ~65,707 Wikipedia views/mo (real interest proxy), season ratio 2.5 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
+   "why": "Holidays & Occasions: 'Mardi Gras' ~65,770 Wikipedia views/mo (real interest proxy), season ratio 2.49 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
    "brief": "Original illustrated Mardi Gras design with short witty phrase, cohesive house palette, gift-ready.",
    "prompt": "original flat illustration celebrating Mardi Gras, warm palette, clean composition, room for short phrase, no logos or trademarks",
    "sources": [
@@ -4158,7 +4158,7 @@
    "price_basis": "economics.js POD variant price",
    "keyword": "new year's gift idea",
    "kind": "general",
-   "why": "Holidays & Occasions: 'New Year's' ~44,492 Wikipedia views/mo (real interest proxy), season ratio 3 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
+   "why": "Holidays & Occasions: 'New Year's' ~44,538 Wikipedia views/mo (real interest proxy), season ratio 3 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
    "brief": "Original illustrated New Year's design with short witty phrase, cohesive house palette, gift-ready.",
    "prompt": "original flat illustration celebrating New Year's, warm palette, clean composition, room for short phrase, no logos or trademarks",
    "sources": [
@@ -4175,7 +4175,7 @@
    "price_basis": "economics.js POD variant price",
    "keyword": "teacher gift",
    "kind": "general",
-   "why": "Professions: 'teacher' ~11,692 Wikipedia views/mo (real interest proxy), season ratio 1.33 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
+   "why": "Professions: 'teacher' ~11,716 Wikipedia views/mo (real interest proxy), season ratio 1.33 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
    "brief": "Original illustrated teacher design with short witty phrase, cohesive house palette, gift-ready.",
    "prompt": "original flat illustration celebrating teacher, warm palette, clean composition, room for short phrase, no logos or trademarks",
    "sources": [
@@ -4192,7 +4192,7 @@
    "price_basis": "economics.js POD variant price",
    "keyword": "pickleball gift",
    "kind": "general",
-   "why": "Hobbies: 'pickleball' ~92,620 Wikipedia views/mo (real interest proxy), season ratio 1.07 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
+   "why": "Hobbies: 'pickleball' ~92,781 Wikipedia views/mo (real interest proxy), season ratio 1.07 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
    "brief": "Original illustrated pickleball design with short witty phrase, cohesive house palette, gift-ready.",
    "prompt": "original flat illustration celebrating pickleball, warm palette, clean composition, room for short phrase, no logos or trademarks",
    "sources": [
@@ -4209,7 +4209,7 @@
    "price_basis": "economics.js POD variant price",
    "keyword": "dentist gift",
    "kind": "general",
-   "why": "Professions: 'dentist' ~12,969 Wikipedia views/mo (real interest proxy), season ratio 1.05 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
+   "why": "Professions: 'dentist' ~12,993 Wikipedia views/mo (real interest proxy), season ratio 1.04 for the next 3 months. Etsy: shoppers search by recipient and occasion (Etsy holiday guide).",
    "brief": "Original illustrated dentist design with short witty phrase, cohesive house palette, gift-ready.",
    "prompt": "original flat illustration celebrating dentist, warm palette, clean composition, room for short phrase, no logos or trademarks",
    "sources": [
@@ -4225,7 +4225,7 @@
    "price": 24,
    "price_basis": "economics.js POD variant price",
    "keyword": "french bulldog mom mug",
-   "why": "French Bulldog: ~29,360 Wikipedia views/mo (real, interest proxy; YoY -39%). Breed-specific designs scale across products (catalogpush); illustrated designs out-pull name-only items (listadum).",
+   "why": "French Bulldog: ~29,424 Wikipedia views/mo (real, interest proxy; YoY -39%). Breed-specific designs scale across products (catalogpush); illustrated designs out-pull name-only items (listadum).",
    "brief": "Watercolor illustration of a French Bulldog dog, head-and-shoulders, warm pastel palette, white background, generous margin for Mug 11oz.",
    "prompt": "watercolor painting of a French Bulldog dog, soft pastel colors, loose brush strokes, white background, centered portrait, high detail eyes, no text",
    "sources": [
@@ -4242,7 +4242,7 @@
    "price": 69,
    "price_basis": "economics.js POD variant price",
    "keyword": "labrador retriever gift",
-   "why": "Labrador Retriever: ~56,611 Wikipedia views/mo (real, interest proxy; YoY -28%). Breed-specific designs scale across products (catalogpush); illustrated designs out-pull name-only items (listadum).",
+   "why": "Labrador Retriever: ~56,734 Wikipedia views/mo (real, interest proxy; YoY -28%). Breed-specific designs scale across products (catalogpush); illustrated designs out-pull name-only items (listadum).",
    "brief": "Watercolor illustration of a Labrador Retriever dog, head-and-shoulders, warm pastel palette, white background, generous margin for Canvas 12x16.",
    "prompt": "watercolor painting of a Labrador Retriever dog, soft pastel colors, loose brush strokes, white background, centered portrait, high detail eyes, no text",
    "sources": [
@@ -4261,8 +4261,8 @@
     "article": "Van_life",
     "url": "https://en.wikipedia.org/wiki/Van_life",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Van_life/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 288,
-    "yoy": 1.406,
+    "avg_monthly_12m": 289,
+    "yoy": 1.41,
     "peak_month": "202601",
     "niche": "Van life",
     "auto_add": false,
@@ -4272,8 +4272,8 @@
     "article": "Journaling",
     "url": "https://en.wikipedia.org/wiki/Journaling",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Journaling/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 567,
-    "yoy": 0.551,
+    "avg_monthly_12m": 568,
+    "yoy": 0.554,
     "peak_month": "202608",
     "niche": "Journaling",
     "auto_add": true,
@@ -4294,8 +4294,8 @@
     "article": "Rucking",
     "url": "https://en.wikipedia.org/wiki/Rucking",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Rucking/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 73,
-    "yoy": 0.084,
+    "avg_monthly_12m": 74,
+    "yoy": 0.089,
     "peak_month": "202601",
     "niche": "Rucking",
     "auto_add": false,
@@ -4305,8 +4305,8 @@
     "article": "Mahjong",
     "url": "https://en.wikipedia.org/wiki/Mahjong",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Mahjong/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 78248,
-    "yoy": 0.065,
+    "avg_monthly_12m": 78448,
+    "yoy": 0.068,
     "peak_month": "202605",
     "niche": "Mahjong",
     "auto_add": true,
@@ -4316,8 +4316,8 @@
     "article": "Gravel_cycling",
     "url": "https://en.wikipedia.org/wiki/Gravel_cycling",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Gravel_cycling/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 1608,
-    "yoy": 0.016,
+    "avg_monthly_12m": 1610,
+    "yoy": 0.017,
     "peak_month": "202604",
     "niche": "Gravel cycling",
     "auto_add": true,
@@ -4327,8 +4327,8 @@
     "article": "Bouldering",
     "url": "https://en.wikipedia.org/wiki/Bouldering",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Bouldering/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 9838,
-    "yoy": -0.002,
+    "avg_monthly_12m": 9856,
+    "yoy": -0.001,
     "peak_month": "202601",
     "niche": "Bouldering",
     "auto_add": false,
@@ -4338,8 +4338,8 @@
     "article": "Bird_feeder",
     "url": "https://en.wikipedia.org/wiki/Bird_feeder",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Bird_feeder/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 2009,
-    "yoy": -0.089,
+    "avg_monthly_12m": 2013,
+    "yoy": -0.087,
     "peak_month": "202605",
     "niche": "Bird feeder",
     "auto_add": false,
@@ -4349,8 +4349,8 @@
     "article": "Cottagecore",
     "url": "https://en.wikipedia.org/wiki/Cottagecore",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Cottagecore/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 8914,
-    "yoy": -0.104,
+    "avg_monthly_12m": 8933,
+    "yoy": -0.102,
     "peak_month": "202512",
     "niche": "Cottagecore",
     "auto_add": false,
@@ -4360,8 +4360,8 @@
     "article": "Crochet",
     "url": "https://en.wikipedia.org/wiki/Crochet",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Crochet/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 12166,
-    "yoy": -0.124,
+    "avg_monthly_12m": 12200,
+    "yoy": -0.122,
     "peak_month": "202601",
     "niche": "Crochet",
     "auto_add": false,
@@ -4371,8 +4371,8 @@
     "article": "Polaroid",
     "url": "https://en.wikipedia.org/wiki/Polaroid",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Polaroid/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 2222,
-    "yoy": -0.13,
+    "avg_monthly_12m": 2226,
+    "yoy": -0.128,
     "peak_month": "202512",
     "niche": "Polaroid",
     "auto_add": false,
@@ -4382,8 +4382,8 @@
     "article": "Birdwatching",
     "url": "https://en.wikipedia.org/wiki/Birdwatching",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Birdwatching/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 5684,
-    "yoy": -0.136,
+    "avg_monthly_12m": 5698,
+    "yoy": -0.134,
     "peak_month": "202605",
     "niche": "Birdwatching",
     "auto_add": false,
@@ -4393,8 +4393,8 @@
     "article": "Astrology",
     "url": "https://en.wikipedia.org/wiki/Astrology",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Astrology/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 35643,
-    "yoy": -0.164,
+    "avg_monthly_12m": 35716,
+    "yoy": -0.162,
     "peak_month": "202601",
     "niche": "Astrology",
     "auto_add": false,
@@ -4404,8 +4404,8 @@
     "article": "Embroidery",
     "url": "https://en.wikipedia.org/wiki/Embroidery",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Embroidery/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 8519,
-    "yoy": -0.183,
+    "avg_monthly_12m": 8538,
+    "yoy": -0.181,
     "peak_month": "202601",
     "niche": "Embroidery",
     "auto_add": false,
@@ -4415,8 +4415,8 @@
     "article": "Axe_throwing",
     "url": "https://en.wikipedia.org/wiki/Axe_throwing",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Axe_throwing/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 1717,
-    "yoy": -0.187,
+    "avg_monthly_12m": 1720,
+    "yoy": -0.186,
     "peak_month": "202603",
     "niche": "Axe throwing",
     "auto_add": false,
@@ -4426,8 +4426,8 @@
     "article": "Tiny_house_movement",
     "url": "https://en.wikipedia.org/wiki/Tiny_house_movement",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Tiny_house_movement/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 576,
-    "yoy": -0.188,
+    "avg_monthly_12m": 577,
+    "yoy": -0.186,
     "peak_month": "202512",
     "niche": "Tiny house movement",
     "auto_add": false,
@@ -4437,8 +4437,8 @@
     "article": "Trail_running",
     "url": "https://en.wikipedia.org/wiki/Trail_running",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Trail_running/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 2544,
-    "yoy": -0.196,
+    "avg_monthly_12m": 2550,
+    "yoy": -0.194,
     "peak_month": "202603",
     "niche": "Trail running",
     "auto_add": false,
@@ -4448,8 +4448,8 @@
     "article": "Cornhole",
     "url": "https://en.wikipedia.org/wiki/Cornhole",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Cornhole/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 14171,
-    "yoy": -0.202,
+    "avg_monthly_12m": 14187,
+    "yoy": -0.201,
     "peak_month": "202603",
     "niche": "Cornhole",
     "auto_add": false,
@@ -4459,8 +4459,8 @@
     "article": "Pottery",
     "url": "https://en.wikipedia.org/wiki/Pottery",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pottery/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 13034,
-    "yoy": -0.215,
+    "avg_monthly_12m": 13072,
+    "yoy": -0.213,
     "peak_month": "202606",
     "niche": "Pottery",
     "auto_add": false,
@@ -4470,8 +4470,8 @@
     "article": "Charcuterie",
     "url": "https://en.wikipedia.org/wiki/Charcuterie",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Charcuterie/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 15007,
-    "yoy": -0.217,
+    "avg_monthly_12m": 15053,
+    "yoy": -0.215,
     "peak_month": "202512",
     "niche": "Charcuterie",
     "auto_add": false,
@@ -4481,8 +4481,8 @@
     "article": "Foraging",
     "url": "https://en.wikipedia.org/wiki/Foraging",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Foraging/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 2917,
-    "yoy": -0.226,
+    "avg_monthly_12m": 2924,
+    "yoy": -0.224,
     "peak_month": "202605",
     "niche": "Foraging",
     "auto_add": false,
@@ -4492,9 +4492,9 @@
     "article": "Tarot",
     "url": "https://en.wikipedia.org/wiki/Tarot",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Tarot/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 60947,
-    "yoy": -0.227,
-    "peak_month": "202512",
+    "avg_monthly_12m": 61107,
+    "yoy": -0.225,
+    "peak_month": "202611",
     "niche": "Tarot",
     "auto_add": false,
     "blocked": null
@@ -4503,8 +4503,8 @@
     "article": "Minimalism",
     "url": "https://en.wikipedia.org/wiki/Minimalism",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Minimalism/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 10369,
-    "yoy": -0.23,
+    "avg_monthly_12m": 10392,
+    "yoy": -0.228,
     "peak_month": "202605",
     "niche": "Minimalism",
     "auto_add": false,
@@ -4514,8 +4514,8 @@
     "article": "Padel",
     "url": "https://en.wikipedia.org/wiki/Padel",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Padel/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 51732,
-    "yoy": -0.233,
+    "avg_monthly_12m": 51829,
+    "yoy": -0.232,
     "peak_month": "202601",
     "niche": "Padel",
     "auto_add": false,
@@ -4525,8 +4525,8 @@
     "article": "Vinyl_revival",
     "url": "https://en.wikipedia.org/wiki/Vinyl_revival",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Vinyl_revival/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 3694,
-    "yoy": -0.264,
+    "avg_monthly_12m": 3704,
+    "yoy": -0.262,
     "peak_month": "202601",
     "niche": "Vinyl revival",
     "auto_add": false,
@@ -4536,8 +4536,8 @@
     "article": "Pickleball",
     "url": "https://en.wikipedia.org/wiki/Pickleball",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pickleball/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 92620,
-    "yoy": -0.267,
+    "avg_monthly_12m": 92781,
+    "yoy": -0.265,
     "peak_month": "202601",
     "niche": "Pickleball",
     "auto_add": false,
@@ -4547,8 +4547,8 @@
     "article": "Pilates",
     "url": "https://en.wikipedia.org/wiki/Pilates",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pilates/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 44357,
-    "yoy": -0.273,
+    "avg_monthly_12m": 44462,
+    "yoy": -0.271,
     "peak_month": "202601",
     "niche": "Pilates",
     "auto_add": false,
@@ -4558,8 +4558,8 @@
     "article": "Sim_racing",
     "url": "https://en.wikipedia.org/wiki/Sim_racing",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Sim_racing/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 3682,
-    "yoy": -0.274,
+    "avg_monthly_12m": 3690,
+    "yoy": -0.273,
     "peak_month": "202512",
     "niche": "Sim racing",
     "auto_add": false,
@@ -4569,8 +4569,8 @@
     "article": "Hydroponics",
     "url": "https://en.wikipedia.org/wiki/Hydroponics",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Hydroponics/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 12217,
-    "yoy": -0.287,
+    "avg_monthly_12m": 12244,
+    "yoy": -0.285,
     "peak_month": "202601",
     "niche": "Hydroponics",
     "auto_add": false,
@@ -4580,8 +4580,8 @@
     "article": "Lego_Technic",
     "url": "https://en.wikipedia.org/wiki/Lego_Technic",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Lego_Technic/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 3131,
-    "yoy": -0.288,
+    "avg_monthly_12m": 3137,
+    "yoy": -0.287,
     "peak_month": "202512",
     "niche": "Lego Technic",
     "auto_add": false,
@@ -4591,8 +4591,8 @@
     "article": "Disc_golf",
     "url": "https://en.wikipedia.org/wiki/Disc_golf",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Disc_golf/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 7766,
-    "yoy": -0.306,
+    "avg_monthly_12m": 7777,
+    "yoy": -0.305,
     "peak_month": "202606",
     "niche": "Disc golf",
     "auto_add": false,
@@ -4602,8 +4602,8 @@
     "article": "Homesteading",
     "url": "https://en.wikipedia.org/wiki/Homesteading",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Homesteading/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 3392,
-    "yoy": -0.313,
+    "avg_monthly_12m": 3400,
+    "yoy": -0.311,
     "peak_month": "202601",
     "niche": "Homesteading",
     "auto_add": false,
@@ -4614,7 +4614,7 @@
     "url": "https://en.wikipedia.org/wiki/Film_photography",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Film_photography/monthly/2024110100/2026113000",
     "avg_monthly_12m": 151,
-    "yoy": -0.317,
+    "yoy": -0.315,
     "peak_month": "202605",
     "niche": "Film photography",
     "auto_add": false,
@@ -4624,8 +4624,8 @@
     "article": "Bonsai",
     "url": "https://en.wikipedia.org/wiki/Bonsai",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Bonsai/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 17110,
-    "yoy": -0.34,
+    "avg_monthly_12m": 17148,
+    "yoy": -0.339,
     "peak_month": "202605",
     "niche": "Bonsai",
     "auto_add": false,
@@ -4635,8 +4635,8 @@
     "article": "Beekeeping",
     "url": "https://en.wikipedia.org/wiki/Beekeeping",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Beekeeping/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 6912,
-    "yoy": -0.347,
+    "avg_monthly_12m": 6930,
+    "yoy": -0.345,
     "peak_month": "202602",
     "niche": "Beekeeping",
     "auto_add": false,
@@ -4646,8 +4646,8 @@
     "article": "Barre_(exercise)",
     "url": "https://en.wikipedia.org/wiki/Barre_(exercise)",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Barre_(exercise)/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 5343,
-    "yoy": -0.348,
+    "avg_monthly_12m": 5350,
+    "yoy": -0.347,
     "peak_month": "202603",
     "niche": "Barre",
     "auto_add": false,
@@ -4657,8 +4657,8 @@
     "article": "Upcycling",
     "url": "https://en.wikipedia.org/wiki/Upcycling",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Upcycling/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 2832,
-    "yoy": -0.367,
+    "avg_monthly_12m": 2842,
+    "yoy": -0.365,
     "peak_month": "202512",
     "niche": "Upcycling",
     "auto_add": false,
@@ -4668,8 +4668,8 @@
     "article": "Crystal_healing",
     "url": "https://en.wikipedia.org/wiki/Crystal_healing",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Crystal_healing/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 3192,
-    "yoy": -0.387,
+    "avg_monthly_12m": 3200,
+    "yoy": -0.386,
     "peak_month": "202603",
     "niche": "Crystal healing",
     "auto_add": false,
@@ -4679,8 +4679,8 @@
     "article": "Bullet_journal",
     "url": "https://en.wikipedia.org/wiki/Bullet_journal",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Bullet_journal/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 3734,
-    "yoy": -0.39,
+    "avg_monthly_12m": 3744,
+    "yoy": -0.388,
     "peak_month": "202601",
     "niche": "Bullet journal",
     "auto_add": false,
@@ -4690,8 +4690,8 @@
     "article": "Kayak_fishing",
     "url": "https://en.wikipedia.org/wiki/Kayak_fishing",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Kayak_fishing/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 163,
-    "yoy": -0.397,
+    "avg_monthly_12m": 164,
+    "yoy": -0.395,
     "peak_month": "202604",
     "niche": "Kayak fishing",
     "auto_add": false,
@@ -4701,8 +4701,8 @@
     "article": "Hot_yoga",
     "url": "https://en.wikipedia.org/wiki/Hot_yoga",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Hot_yoga/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 3566,
-    "yoy": -0.4,
+    "avg_monthly_12m": 3577,
+    "yoy": -0.398,
     "peak_month": "202601",
     "niche": "Hot yoga",
     "auto_add": false,
@@ -4712,8 +4712,8 @@
     "article": "Sourdough",
     "url": "https://en.wikipedia.org/wiki/Sourdough",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Sourdough/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 33062,
-    "yoy": -0.42,
+    "avg_monthly_12m": 33173,
+    "yoy": -0.418,
     "peak_month": "202601",
     "niche": "Sourdough",
     "auto_add": false,
@@ -4723,8 +4723,8 @@
     "article": "Overlanding",
     "url": "https://en.wikipedia.org/wiki/Overlanding",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Overlanding/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 1566,
-    "yoy": -0.44,
+    "avg_monthly_12m": 1568,
+    "yoy": -0.439,
     "peak_month": "202601",
     "niche": "Overlanding",
     "auto_add": false,
@@ -4734,8 +4734,8 @@
     "article": "Spikeball",
     "url": "https://en.wikipedia.org/wiki/Spikeball",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Spikeball/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 94,
-    "yoy": -0.461,
+    "avg_monthly_12m": 95,
+    "yoy": -0.46,
     "peak_month": "202601",
     "niche": "Spikeball",
     "auto_add": false,
@@ -4745,8 +4745,8 @@
     "article": "Terrarium",
     "url": "https://en.wikipedia.org/wiki/Terrarium",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Terrarium/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 3992,
-    "yoy": -0.466,
+    "avg_monthly_12m": 4001,
+    "yoy": -0.465,
     "peak_month": "202512",
     "niche": "Terrarium",
     "auto_add": false,
@@ -4767,8 +4767,8 @@
     "article": "Matcha",
     "url": "https://en.wikipedia.org/wiki/Matcha",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Matcha/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 71061,
-    "yoy": -0.509,
+    "avg_monthly_12m": 71178,
+    "yoy": -0.508,
     "peak_month": "202603",
     "niche": "Matcha",
     "auto_add": false,
@@ -4778,8 +4778,8 @@
     "article": "Kombucha",
     "url": "https://en.wikipedia.org/wiki/Kombucha",
     "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Kombucha/monthly/2024110100/2026113000",
-    "avg_monthly_12m": 53383,
-    "yoy": -0.536,
+    "avg_monthly_12m": 53461,
+    "yoy": -0.535,
     "peak_month": "202601",
     "niche": "Kombucha",
     "auto_add": false,
@@ -4821,7 +4821,7 @@
    "article": "Valentine%27s_Day",
    "url": "https://en.wikipedia.org/wiki/Valentine%27s_Day",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Valentine%27s_Day/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 104407,
+   "avg_monthly_12m": 104464,
    "yoy": -0.354,
    "peak_month": "202602",
    "monthly": [
@@ -4919,7 +4919,7 @@
     ],
     [
      "202611",
-     20814
+     21492
     ]
    ],
    "season_ratio": 3,
@@ -4931,8 +4931,8 @@
    "article": "Hanukkah",
    "url": "https://en.wikipedia.org/wiki/Hanukkah",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Hanukkah/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 85585,
-   "yoy": -0.161,
+   "avg_monthly_12m": 86117,
+   "yoy": -0.156,
    "peak_month": "202512",
    "monthly": [
     [
@@ -5029,11 +5029,11 @@
     ],
     [
      "202611",
-     61363
+     67748
     ]
    ],
    "season_ratio": 3,
-   "score": 2.716
+   "score": 2.724
   },
   {
    "category": "holidays & occasions",
@@ -5041,8 +5041,8 @@
    "article": "Kwanzaa",
    "url": "https://en.wikipedia.org/wiki/Kwanzaa",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Kwanzaa/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 76879,
-   "yoy": -0.176,
+   "avg_monthly_12m": 77121,
+   "yoy": -0.174,
    "peak_month": "202512",
    "monthly": [
     [
@@ -5139,11 +5139,11 @@
     ],
     [
      "202611",
-     46201
+     49105
     ]
    ],
    "season_ratio": 3,
-   "score": 2.574
+   "score": 2.578
   },
   {
    "category": "holidays & occasions",
@@ -5151,8 +5151,8 @@
    "article": "Christmas",
    "url": "https://en.wikipedia.org/wiki/Christmas",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Christmas/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 91299,
-   "yoy": -0.302,
+   "avg_monthly_12m": 91902,
+   "yoy": -0.297,
    "peak_month": "202512",
    "monthly": [
     [
@@ -5249,11 +5249,11 @@
     ],
     [
      "202611",
-     104212
+     111450
     ]
    ],
-   "season_ratio": 2.53,
-   "score": 2.366
+   "season_ratio": 2.52,
+   "score": 2.364
   },
   {
    "category": "holidays & occasions",
@@ -5261,7 +5261,7 @@
    "article": "Mardi_Gras",
    "url": "https://en.wikipedia.org/wiki/Mardi_Gras",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Mardi_Gras/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 65707,
+   "avg_monthly_12m": 65770,
    "yoy": -0.324,
    "peak_month": "202602",
    "monthly": [
@@ -5359,11 +5359,11 @@
     ],
     [
      "202611",
-     26159
+     26914
     ]
    ],
-   "season_ratio": 2.5,
-   "score": 1.983
+   "season_ratio": 2.49,
+   "score": 1.976
   },
   {
    "category": "holidays & occasions",
@@ -5371,8 +5371,8 @@
    "article": "New_Year%27s_Eve",
    "url": "https://en.wikipedia.org/wiki/New_Year%27s_Eve",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/New_Year%27s_Eve/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 44492,
-   "yoy": -0.001,
+   "avg_monthly_12m": 44538,
+   "yoy": 0.0,
    "peak_month": "202512",
    "monthly": [
     [
@@ -5469,11 +5469,11 @@
     ],
     [
      "202611",
-     9503
+     10055
     ]
    ],
    "season_ratio": 3,
-   "score": 1.958
+   "score": 1.959
   },
   {
    "category": "professions",
@@ -5481,8 +5481,8 @@
    "article": "Teacher",
    "url": "https://en.wikipedia.org/wiki/Teacher",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Teacher/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 11692,
-   "yoy": -0.527,
+   "avg_monthly_12m": 11716,
+   "yoy": -0.526,
    "peak_month": "202512",
    "monthly": [
     [
@@ -5579,7 +5579,7 @@
     ],
     [
      "202611",
-     8740
+     9027
     ]
    ],
    "season_ratio": 1.33,
@@ -5591,8 +5591,8 @@
    "article": "Pickleball",
    "url": "https://en.wikipedia.org/wiki/Pickleball",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pickleball/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 92620,
-   "yoy": -0.267,
+   "avg_monthly_12m": 92781,
+   "yoy": -0.265,
    "peak_month": "202601",
    "monthly": [
     [
@@ -5689,7 +5689,7 @@
     ],
     [
      "202611",
-     58798
+     60725
     ]
    ],
    "season_ratio": 1.07,
@@ -5701,8 +5701,8 @@
    "article": "Dentist",
    "url": "https://en.wikipedia.org/wiki/Dentist",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Dentist/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 12969,
-   "yoy": -0.445,
+   "avg_monthly_12m": 12993,
+   "yoy": -0.444,
    "peak_month": "202608",
    "monthly": [
     [
@@ -5799,11 +5799,11 @@
     ],
     [
      "202611",
-     12102
+     12397
     ]
    ],
-   "season_ratio": 1.05,
-   "score": 1.05
+   "season_ratio": 1.04,
+   "score": 1.04
   },
   {
    "category": "professions",
@@ -5811,8 +5811,8 @@
    "article": "Physician",
    "url": "https://en.wikipedia.org/wiki/Physician",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Physician/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 10346,
-   "yoy": -0.578,
+   "avg_monthly_12m": 10372,
+   "yoy": -0.577,
    "peak_month": "202512",
    "monthly": [
     [
@@ -5909,11 +5909,11 @@
     ],
     [
      "202611",
-     7950
+     8257
     ]
    ],
    "season_ratio": 1.12,
-   "score": 1.0
+   "score": 1.001
   },
   {
    "category": "humor",
@@ -5921,8 +5921,8 @@
    "article": "Pun",
    "url": "https://en.wikipedia.org/wiki/Pun",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pun/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 8996,
-   "yoy": -0.191,
+   "avg_monthly_12m": 9022,
+   "yoy": -0.188,
    "peak_month": "202609",
    "monthly": [
     [
@@ -6019,7 +6019,7 @@
     ],
     [
      "202611",
-     7325
+     7637
     ]
    ],
    "season_ratio": 1.0,
@@ -6031,8 +6031,8 @@
    "article": "Sarcasm",
    "url": "https://en.wikipedia.org/wiki/Sarcasm",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Sarcasm/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 7947,
-   "yoy": -0.253,
+   "avg_monthly_12m": 7965,
+   "yoy": -0.251,
    "peak_month": "202604",
    "monthly": [
     [
@@ -6129,7 +6129,7 @@
     ],
     [
      "202611",
-     6337
+     6560
     ]
    ],
    "season_ratio": 1.06,
@@ -6141,8 +6141,8 @@
    "article": "Dad_joke",
    "url": "https://en.wikipedia.org/wiki/Dad_joke",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Dad_joke/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 5992,
-   "yoy": -0.235,
+   "avg_monthly_12m": 6006,
+   "yoy": -0.233,
    "peak_month": "202601",
    "monthly": [
     [
@@ -6239,11 +6239,11 @@
     ],
     [
      "202611",
-     3881
+     4040
     ]
    ],
    "season_ratio": 1.22,
-   "score": 0.996
+   "score": 0.995
   },
   {
    "category": "family roles",
@@ -6251,8 +6251,8 @@
    "article": "Father",
    "url": "https://en.wikipedia.org/wiki/Father",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Father/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 9387,
-   "yoy": -0.208,
+   "avg_monthly_12m": 9409,
+   "yoy": -0.207,
    "peak_month": "202606",
    "monthly": [
     [
@@ -6349,7 +6349,7 @@
     ],
     [
      "202611",
-     7653
+     7914
     ]
    ],
    "season_ratio": 0.99,
@@ -6361,8 +6361,8 @@
    "article": "Mother",
    "url": "https://en.wikipedia.org/wiki/Mother",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Mother/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 9326,
-   "yoy": -0.175,
+   "avg_monthly_12m": 9345,
+   "yoy": -0.174,
    "peak_month": "202605",
    "monthly": [
     [
@@ -6459,7 +6459,7 @@
     ],
     [
      "202611",
-     7402
+     7640
     ]
    ],
    "season_ratio": 0.98,
@@ -6471,8 +6471,8 @@
    "article": "Humour",
    "url": "https://en.wikipedia.org/wiki/Humour",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Humour/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 7705,
-   "yoy": -0.15,
+   "avg_monthly_12m": 7726,
+   "yoy": -0.148,
    "peak_month": "202605",
    "monthly": [
     [
@@ -6569,7 +6569,7 @@
     ],
     [
      "202611",
-     7715
+     7976
     ]
    ],
    "season_ratio": 0.96,
@@ -6581,8 +6581,8 @@
    "article": "Police_officer",
    "url": "https://en.wikipedia.org/wiki/Police_officer",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Police_officer/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 8149,
-   "yoy": -0.199,
+   "avg_monthly_12m": 8169,
+   "yoy": -0.197,
    "peak_month": "202601",
    "monthly": [
     [
@@ -6679,11 +6679,11 @@
     ],
     [
      "202611",
-     6680
+     6921
     ]
    ],
-   "season_ratio": 1.11,
-   "score": 0.88
+   "season_ratio": 1.1,
+   "score": 0.872
   },
   {
    "category": "professions",
@@ -6691,8 +6691,8 @@
    "article": "Firefighter",
    "url": "https://en.wikipedia.org/wiki/Firefighter",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Firefighter/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 8641,
-   "yoy": -0.299,
+   "avg_monthly_12m": 8665,
+   "yoy": -0.297,
    "peak_month": "202605",
    "monthly": [
     [
@@ -6789,11 +6789,11 @@
     ],
     [
      "202611",
-     7033
+     7328
     ]
    ],
    "season_ratio": 1.0,
-   "score": 0.816
+   "score": 0.817
   },
   {
    "category": "professions",
@@ -6801,8 +6801,8 @@
    "article": "Paramedic",
    "url": "https://en.wikipedia.org/wiki/Paramedic",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Paramedic/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 6535,
-   "yoy": -0.213,
+   "avg_monthly_12m": 6551,
+   "yoy": -0.211,
    "peak_month": "202601",
    "monthly": [
     [
@@ -6899,7 +6899,7 @@
     ],
     [
      "202611",
-     4991
+     5189
     ]
    ],
    "season_ratio": 1.09,
@@ -6911,8 +6911,8 @@
    "article": "Uncle",
    "url": "https://en.wikipedia.org/wiki/Uncle",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Uncle/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 4350,
-   "yoy": -0.258,
+   "avg_monthly_12m": 4360,
+   "yoy": -0.256,
    "peak_month": "202512",
    "monthly": [
     [
@@ -7009,7 +7009,7 @@
     ],
     [
      "202611",
-     3531
+     3652
     ]
    ],
    "season_ratio": 1.13,
@@ -7021,8 +7021,8 @@
    "article": "Sister",
    "url": "https://en.wikipedia.org/wiki/Sister",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Sister/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 2913,
-   "yoy": -0.254,
+   "avg_monthly_12m": 2918,
+   "yoy": -0.253,
    "peak_month": "202512",
    "monthly": [
     [
@@ -7119,11 +7119,11 @@
     ],
     [
      "202611",
-     2437
+     2487
     ]
    ],
-   "season_ratio": 1.29,
-   "score": 0.719
+   "season_ratio": 1.28,
+   "score": 0.713
   },
   {
    "category": "family roles",
@@ -7131,8 +7131,8 @@
    "article": "Daughter",
    "url": "https://en.wikipedia.org/wiki/Daughter",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Daughter/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 3029,
-   "yoy": -0.303,
+   "avg_monthly_12m": 3034,
+   "yoy": -0.302,
    "peak_month": "202512",
    "monthly": [
     [
@@ -7229,121 +7229,11 @@
     ],
     [
      "202611",
-     2372
+     2434
     ]
    ],
-   "season_ratio": 1.26,
-   "score": 0.716
-  },
-  {
-   "category": "holidays & occasions",
-   "niche": "winter",
-   "article": "Winter",
-   "url": "https://en.wikipedia.org/wiki/Winter",
-   "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Winter/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 17354,
-   "yoy": -0.366,
-   "peak_month": "202512",
-   "monthly": [
-    [
-     "202412",
-     49264
-    ],
-    [
-     "202501",
-     38717
-    ],
-    [
-     "202502",
-     29059
-    ],
-    [
-     "202503",
-     25845
-    ],
-    [
-     "202504",
-     17758
-    ],
-    [
-     "202505",
-     19398
-    ],
-    [
-     "202506",
-     19673
-    ],
-    [
-     "202507",
-     18774
-    ],
-    [
-     "202508",
-     21449
-    ],
-    [
-     "202509",
-     24784
-    ],
-    [
-     "202510",
-     26966
-    ],
-    [
-     "202511",
-     36984
-    ],
-    [
-     "202512",
-     39124
-    ],
-    [
-     "202601",
-     27545
-    ],
-    [
-     "202602",
-     18714
-    ],
-    [
-     "202603",
-     14731
-    ],
-    [
-     "202604",
-     11154
-    ],
-    [
-     "202605",
-     11717
-    ],
-    [
-     "202606",
-     11183
-    ],
-    [
-     "202607",
-     10511
-    ],
-    [
-     "202608",
-     11762
-    ],
-    [
-     "202609",
-     15091
-    ],
-    [
-     "202610",
-     16860
-    ],
-    [
-     "202611",
-     19854
-    ]
-   ],
-   "season_ratio": 1.64,
-   "score": 0.669
+   "season_ratio": 1.25,
+   "score": 0.71
   },
   {
    "category": "professions",
@@ -7351,8 +7241,8 @@
    "article": "Veterinarian",
    "url": "https://en.wikipedia.org/wiki/Veterinarian",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Veterinarian/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 12518,
-   "yoy": -0.009,
+   "avg_monthly_12m": 12551,
+   "yoy": -0.006,
    "peak_month": "202603",
    "monthly": [
     [
@@ -7449,11 +7339,121 @@
     ],
     [
      "202611",
-     8133
+     8521
     ]
    ],
    "season_ratio": 0.68,
    "score": 0.668
+  },
+  {
+   "category": "holidays & occasions",
+   "niche": "winter",
+   "article": "Winter",
+   "url": "https://en.wikipedia.org/wiki/Winter",
+   "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Winter/monthly/2024110100/2026113000",
+   "avg_monthly_12m": 17440,
+   "yoy": -0.363,
+   "peak_month": "202512",
+   "monthly": [
+    [
+     "202412",
+     49264
+    ],
+    [
+     "202501",
+     38717
+    ],
+    [
+     "202502",
+     29059
+    ],
+    [
+     "202503",
+     25845
+    ],
+    [
+     "202504",
+     17758
+    ],
+    [
+     "202505",
+     19398
+    ],
+    [
+     "202506",
+     19673
+    ],
+    [
+     "202507",
+     18774
+    ],
+    [
+     "202508",
+     21449
+    ],
+    [
+     "202509",
+     24784
+    ],
+    [
+     "202510",
+     26966
+    ],
+    [
+     "202511",
+     36984
+    ],
+    [
+     "202512",
+     39124
+    ],
+    [
+     "202601",
+     27545
+    ],
+    [
+     "202602",
+     18714
+    ],
+    [
+     "202603",
+     14731
+    ],
+    [
+     "202604",
+     11154
+    ],
+    [
+     "202605",
+     11717
+    ],
+    [
+     "202606",
+     11183
+    ],
+    [
+     "202607",
+     10511
+    ],
+    [
+     "202608",
+     11762
+    ],
+    [
+     "202609",
+     15091
+    ],
+    [
+     "202610",
+     16860
+    ],
+    [
+     "202611",
+     20893
+    ]
+   ],
+   "season_ratio": 1.63,
+   "score": 0.666
   },
   {
    "category": "professions",
@@ -7461,8 +7461,8 @@
    "article": "Pharmacist",
    "url": "https://en.wikipedia.org/wiki/Pharmacist",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pharmacist/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 4954,
-   "yoy": -0.405,
+   "avg_monthly_12m": 4965,
+   "yoy": -0.404,
    "peak_month": "202601",
    "monthly": [
     [
@@ -7559,7 +7559,7 @@
     ],
     [
      "202611",
-     3914
+     4042
     ]
    ],
    "season_ratio": 1.05,
@@ -7571,8 +7571,8 @@
    "article": "Marathon",
    "url": "https://en.wikipedia.org/wiki/Marathon",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Marathon/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 51217,
-   "yoy": -0.115,
+   "avg_monthly_12m": 51309,
+   "yoy": -0.114,
    "peak_month": "202604",
    "monthly": [
     [
@@ -7669,7 +7669,7 @@
     ],
     [
      "202611",
-     43512
+     44614
     ]
    ],
    "season_ratio": 0.85,
@@ -7681,8 +7681,8 @@
    "article": "Maine_Coon",
    "url": "https://en.wikipedia.org/wiki/Maine_Coon",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Maine_Coon/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 77569,
-   "yoy": -0.266,
+   "avg_monthly_12m": 77745,
+   "yoy": -0.264,
    "peak_month": "202601",
    "monthly": [
     [
@@ -7779,7 +7779,7 @@
     ],
     [
      "202611",
-     72447
+     74553
     ]
    ],
    "season_ratio": 1.11,
@@ -7791,8 +7791,8 @@
    "article": "Tennis",
    "url": "https://en.wikipedia.org/wiki/Tennis",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Tennis/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 33292,
-   "yoy": -0.289,
+   "avg_monthly_12m": 33355,
+   "yoy": -0.287,
    "peak_month": "202607",
    "monthly": [
     [
@@ -7889,7 +7889,7 @@
     ],
     [
      "202611",
-     20790
+     21545
     ]
    ],
    "season_ratio": 1.03,
@@ -7901,8 +7901,8 @@
    "article": "Brother",
    "url": "https://en.wikipedia.org/wiki/Brother",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Brother/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 3039,
-   "yoy": -0.078,
+   "avg_monthly_12m": 3046,
+   "yoy": -0.075,
    "peak_month": "202601",
    "monthly": [
     [
@@ -7999,121 +7999,11 @@
     ],
     [
      "202611",
-     3209
+     3296
     ]
    ],
    "season_ratio": 1.08,
-   "score": 0.615
-  },
-  {
-   "category": "family roles",
-   "niche": "auntie",
-   "article": "Aunt",
-   "url": "https://en.wikipedia.org/wiki/Aunt",
-   "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Aunt/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 2754,
-   "yoy": -0.222,
-   "peak_month": "202605",
-   "monthly": [
-    [
-     "202412",
-     3858
-    ],
-    [
-     "202501",
-     3888
-    ],
-    [
-     "202502",
-     4090
-    ],
-    [
-     "202503",
-     3462
-    ],
-    [
-     "202504",
-     3331
-    ],
-    [
-     "202505",
-     3703
-    ],
-    [
-     "202506",
-     3369
-    ],
-    [
-     "202507",
-     3457
-    ],
-    [
-     "202508",
-     3460
-    ],
-    [
-     "202509",
-     3309
-    ],
-    [
-     "202510",
-     3299
-    ],
-    [
-     "202511",
-     3266
-    ],
-    [
-     "202512",
-     3423
-    ],
-    [
-     "202601",
-     3025
-    ],
-    [
-     "202602",
-     2520
-    ],
-    [
-     "202603",
-     2510
-    ],
-    [
-     "202604",
-     2822
-    ],
-    [
-     "202605",
-     3439
-    ],
-    [
-     "202606",
-     2997
-    ],
-    [
-     "202607",
-     2683
-    ],
-    [
-     "202608",
-     2781
-    ],
-    [
-     "202609",
-     2473
-    ],
-    [
-     "202610",
-     2353
-    ],
-    [
-     "202611",
-     2022
-    ]
-   ],
-   "season_ratio": 1.09,
-   "score": 0.59
+   "score": 0.614
   },
   {
    "category": "pets",
@@ -8121,8 +8011,8 @@
    "article": "Dachshund",
    "url": "https://en.wikipedia.org/wiki/Dachshund",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Dachshund/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 86589,
-   "yoy": -0.097,
+   "avg_monthly_12m": 86836,
+   "yoy": -0.094,
    "peak_month": "202607",
    "monthly": [
     [
@@ -8219,11 +8109,121 @@
     ],
     [
      "202611",
-     80667
+     83631
     ]
    ],
    "season_ratio": 0.98,
    "score": 0.588
+  },
+  {
+   "category": "family roles",
+   "niche": "auntie",
+   "article": "Aunt",
+   "url": "https://en.wikipedia.org/wiki/Aunt",
+   "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Aunt/monthly/2024110100/2026113000",
+   "avg_monthly_12m": 2762,
+   "yoy": -0.22,
+   "peak_month": "202605",
+   "monthly": [
+    [
+     "202412",
+     3858
+    ],
+    [
+     "202501",
+     3888
+    ],
+    [
+     "202502",
+     4090
+    ],
+    [
+     "202503",
+     3462
+    ],
+    [
+     "202504",
+     3331
+    ],
+    [
+     "202505",
+     3703
+    ],
+    [
+     "202506",
+     3369
+    ],
+    [
+     "202507",
+     3457
+    ],
+    [
+     "202508",
+     3460
+    ],
+    [
+     "202509",
+     3309
+    ],
+    [
+     "202510",
+     3299
+    ],
+    [
+     "202511",
+     3266
+    ],
+    [
+     "202512",
+     3423
+    ],
+    [
+     "202601",
+     3025
+    ],
+    [
+     "202602",
+     2520
+    ],
+    [
+     "202603",
+     2510
+    ],
+    [
+     "202604",
+     2822
+    ],
+    [
+     "202605",
+     3439
+    ],
+    [
+     "202606",
+     2997
+    ],
+    [
+     "202607",
+     2683
+    ],
+    [
+     "202608",
+     2781
+    ],
+    [
+     "202609",
+     2473
+    ],
+    [
+     "202610",
+     2353
+    ],
+    [
+     "202611",
+     2115
+    ]
+   ],
+   "season_ratio": 1.08,
+   "score": 0.585
   },
   {
    "category": "holidays & occasions",
@@ -8231,8 +8231,8 @@
    "article": "Easter",
    "url": "https://en.wikipedia.org/wiki/Easter",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Easter/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 84166,
-   "yoy": -0.28,
+   "avg_monthly_12m": 84230,
+   "yoy": -0.279,
    "peak_month": "202604",
    "monthly": [
     [
@@ -8329,11 +8329,11 @@
     ],
     [
      "202611",
-     20441
+     21205
     ]
    ],
-   "season_ratio": 0.65,
-   "score": 0.584
+   "season_ratio": 0.64,
+   "score": 0.575
   },
   {
    "category": "pets",
@@ -8341,8 +8341,8 @@
    "article": "German_Shepherd",
    "url": "https://en.wikipedia.org/wiki/German_Shepherd",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/German_Shepherd/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 63341,
-   "yoy": -0.281,
+   "avg_monthly_12m": 63476,
+   "yoy": -0.28,
    "peak_month": "202601",
    "monthly": [
     [
@@ -8439,11 +8439,11 @@
     ],
     [
      "202611",
-     53908
+     55539
     ]
    ],
    "season_ratio": 1.11,
-   "score": 0.57
+   "score": 0.569
   },
   {
    "category": "pets",
@@ -8451,8 +8451,8 @@
    "article": "Labrador_Retriever",
    "url": "https://en.wikipedia.org/wiki/Labrador_Retriever",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Labrador_Retriever/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 56611,
-   "yoy": -0.276,
+   "avg_monthly_12m": 56734,
+   "yoy": -0.275,
    "peak_month": "202601",
    "monthly": [
     [
@@ -8549,11 +8549,11 @@
     ],
     [
      "202611",
-     45459
+     46933
     ]
    ],
-   "season_ratio": 1.09,
-   "score": 0.529
+   "season_ratio": 1.08,
+   "score": 0.524
   },
   {
    "category": "family roles",
@@ -8561,8 +8561,8 @@
    "article": "Son",
    "url": "https://en.wikipedia.org/wiki/Son",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Son/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 2857,
-   "yoy": 0.009,
+   "avg_monthly_12m": 2864,
+   "yoy": 0.011,
    "peak_month": "202605",
    "monthly": [
     [
@@ -8659,7 +8659,7 @@
     ],
     [
      "202611",
-     2557
+     2647
     ]
    ],
    "season_ratio": 0.94,
@@ -8671,8 +8671,8 @@
    "article": "Golden_Retriever",
    "url": "https://en.wikipedia.org/wiki/Golden_Retriever",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Golden_Retriever/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 62292,
-   "yoy": -0.227,
+   "avg_monthly_12m": 62444,
+   "yoy": -0.225,
    "peak_month": "202601",
    "monthly": [
     [
@@ -8769,7 +8769,7 @@
     ],
     [
      "202611",
-     55470
+     57295
     ]
    ],
    "season_ratio": 1.02,
@@ -8781,8 +8781,8 @@
    "article": "Papa",
    "url": "https://en.wikipedia.org/wiki/Papa",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Papa/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 1489,
-   "yoy": -0.055,
+   "avg_monthly_12m": 1493,
+   "yoy": -0.052,
    "peak_month": "202601",
    "monthly": [
     [
@@ -8879,7 +8879,7 @@
     ],
     [
      "202611",
-     1323
+     1376
     ]
    ],
    "season_ratio": 1.27,
@@ -8891,8 +8891,8 @@
    "article": "Golf",
    "url": "https://en.wikipedia.org/wiki/Golf",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Golf/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 25219,
-   "yoy": -0.286,
+   "avg_monthly_12m": 25276,
+   "yoy": -0.285,
    "peak_month": "202604",
    "monthly": [
     [
@@ -8989,7 +8989,7 @@
     ],
     [
      "202611",
-     19209
+     19887
     ]
    ],
    "season_ratio": 0.93,
@@ -9001,8 +9001,8 @@
    "article": "Mother%27s_Day",
    "url": "https://en.wikipedia.org/wiki/Mother%27s_Day",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Mother%27s_Day/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 86047,
-   "yoy": -0.264,
+   "avg_monthly_12m": 86169,
+   "yoy": -0.263,
    "peak_month": "202605",
    "monthly": [
     [
@@ -9099,7 +9099,7 @@
     ],
     [
      "202611",
-     13408
+     14874
     ]
    ],
    "season_ratio": 0.5,
@@ -9111,8 +9111,8 @@
    "article": "Dental_hygienist",
    "url": "https://en.wikipedia.org/wiki/Dental_hygienist",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Dental_hygienist/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 2799,
-   "yoy": -0.354,
+   "avg_monthly_12m": 2806,
+   "yoy": -0.353,
    "peak_month": "202608",
    "monthly": [
     [
@@ -9209,7 +9209,7 @@
     ],
     [
      "202611",
-     2399
+     2480
     ]
    ],
    "season_ratio": 0.95,
@@ -9221,8 +9221,8 @@
    "article": "Dispatcher",
    "url": "https://en.wikipedia.org/wiki/Dispatcher",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Dispatcher/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 1708,
-   "yoy": -0.309,
+   "avg_monthly_12m": 1713,
+   "yoy": -0.307,
    "peak_month": "202512",
    "monthly": [
     [
@@ -9319,11 +9319,11 @@
     ],
     [
      "202611",
-     1462
+     1520
     ]
    ],
    "season_ratio": 1.07,
-   "score": 0.388
+   "score": 0.389
   },
   {
    "category": "professions",
@@ -9331,8 +9331,8 @@
    "article": "Nurse",
    "url": "https://en.wikipedia.org/wiki/Nurse",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Nurse/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 1635,
-   "yoy": -0.172,
+   "avg_monthly_12m": 1639,
+   "yoy": -0.17,
    "peak_month": "202601",
    "monthly": [
     [
@@ -9429,11 +9429,11 @@
     ],
     [
      "202611",
-     1357
+     1411
     ]
    ],
-   "season_ratio": 1.08,
-   "score": 0.383
+   "season_ratio": 1.07,
+   "score": 0.38
   },
   {
    "category": "pets",
@@ -9441,8 +9441,8 @@
    "article": "French_Bulldog",
    "url": "https://en.wikipedia.org/wiki/French_Bulldog",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/French_Bulldog/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 29360,
-   "yoy": -0.393,
+   "avg_monthly_12m": 29424,
+   "yoy": -0.392,
    "peak_month": "202512",
    "monthly": [
     [
@@ -9539,7 +9539,7 @@
     ],
     [
      "202611",
-     24118
+     24885
     ]
    ],
    "season_ratio": 1.08,
@@ -9551,8 +9551,8 @@
    "article": "Surfing",
    "url": "https://en.wikipedia.org/wiki/Surfing",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Surfing/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 10986,
-   "yoy": -0.299,
+   "avg_monthly_12m": 11016,
+   "yoy": -0.297,
    "peak_month": "202512",
    "monthly": [
     [
@@ -9649,11 +9649,11 @@
     ],
     [
      "202611",
-     9295
+     9662
     ]
    ],
-   "season_ratio": 1.07,
-   "score": 0.369
+   "season_ratio": 1.06,
+   "score": 0.365
   },
   {
    "category": "family roles",
@@ -9661,8 +9661,8 @@
    "article": "Nana",
    "url": "https://en.wikipedia.org/wiki/Nana",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Nana/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 909,
-   "yoy": -0.264,
+   "avg_monthly_12m": 911,
+   "yoy": -0.263,
    "peak_month": "202601",
    "monthly": [
     [
@@ -9759,7 +9759,7 @@
     ],
     [
      "202611",
-     722
+     739
     ]
    ],
    "season_ratio": 1.17,
@@ -9771,7 +9771,7 @@
    "article": "Galentine's_Day",
    "url": "https://en.wikipedia.org/wiki/Galentine's_Day",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Galentine's_Day/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 965,
+   "avg_monthly_12m": 966,
    "yoy": -0.585,
    "peak_month": "202602",
    "monthly": [
@@ -9869,7 +9869,7 @@
     ],
     [
      "202611",
-     65
+     69
     ]
    ],
    "season_ratio": 3,
@@ -9881,8 +9881,8 @@
    "article": "Fly_fishing",
    "url": "https://en.wikipedia.org/wiki/Fly_fishing",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Fly_fishing/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 8419,
-   "yoy": -0.263,
+   "avg_monthly_12m": 8436,
+   "yoy": -0.262,
    "peak_month": "202605",
    "monthly": [
     [
@@ -9979,7 +9979,7 @@
     ],
     [
      "202611",
-     5579
+     5778
     ]
    ],
    "season_ratio": 0.94,
@@ -9991,8 +9991,8 @@
    "article": "Earth_Day",
    "url": "https://en.wikipedia.org/wiki/Earth_Day",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Earth_Day/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 33009,
-   "yoy": -0.227,
+   "avg_monthly_12m": 33026,
+   "yoy": -0.226,
    "peak_month": "202604",
    "monthly": [
     [
@@ -10089,7 +10089,7 @@
     ],
     [
      "202611",
-     5283
+     5486
     ]
    ],
    "season_ratio": 0.5,
@@ -10101,8 +10101,8 @@
    "article": "Mimi",
    "url": "https://en.wikipedia.org/wiki/Mimi",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Mimi/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 513,
-   "yoy": -0.059,
+   "avg_monthly_12m": 515,
+   "yoy": -0.055,
    "peak_month": "202512",
    "monthly": [
     [
@@ -10199,11 +10199,11 @@
     ],
     [
      "202611",
-     647
+     669
     ]
    ],
-   "season_ratio": 1.16,
-   "score": 0.271
+   "season_ratio": 1.15,
+   "score": 0.269
   },
   {
    "category": "hobbies",
@@ -10211,8 +10211,8 @@
    "article": "Running",
    "url": "https://en.wikipedia.org/wiki/Running",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Running/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 18932,
-   "yoy": 0.346,
+   "avg_monthly_12m": 18966,
+   "yoy": 0.349,
    "peak_month": "202609",
    "monthly": [
     [
@@ -10309,7 +10309,7 @@
     ],
     [
      "202611",
-     16363
+     16781
     ]
    ],
    "season_ratio": 0.59,
@@ -10321,7 +10321,7 @@
    "article": "Pi_Day",
    "url": "https://en.wikipedia.org/wiki/Pi_Day",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pi_Day/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 25774,
+   "avg_monthly_12m": 25784,
    "yoy": 0.286,
    "peak_month": "202603",
    "monthly": [
@@ -10419,7 +10419,7 @@
     ],
     [
      "202611",
-     3076
+     3199
     ]
    ],
    "season_ratio": 0.5,
@@ -10431,8 +10431,8 @@
    "article": "Grandmother",
    "url": "https://en.wikipedia.org/wiki/Grandmother",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grandmother/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 512,
-   "yoy": -0.157,
+   "avg_monthly_12m": 514,
+   "yoy": -0.155,
    "peak_month": "202605",
    "monthly": [
     [
@@ -10529,7 +10529,7 @@
     ],
     [
      "202611",
-     425
+     441
     ]
    ],
    "season_ratio": 1.0,
@@ -10541,8 +10541,8 @@
    "article": "Camping",
    "url": "https://en.wikipedia.org/wiki/Camping",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Camping/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 20010,
-   "yoy": 2.387,
+   "avg_monthly_12m": 20032,
+   "yoy": 2.39,
    "peak_month": "202611",
    "monthly": [
     [
@@ -10639,7 +10639,7 @@
     ],
     [
      "202611",
-     119578
+     119840
     ]
    ],
    "season_ratio": 0.5,
@@ -10651,8 +10651,8 @@
    "article": "Fishing",
    "url": "https://en.wikipedia.org/wiki/Fishing",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Fishing/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 14934,
-   "yoy": 0.489,
+   "avg_monthly_12m": 14966,
+   "yoy": 0.492,
    "peak_month": "202609",
    "monthly": [
     [
@@ -10749,7 +10749,7 @@
     ],
     [
      "202611",
-     13064
+     13438
     ]
    ],
    "season_ratio": 0.54,
@@ -10761,8 +10761,8 @@
    "article": "Hiking",
    "url": "https://en.wikipedia.org/wiki/Hiking",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Hiking/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 12496,
-   "yoy": 0.214,
+   "avg_monthly_12m": 12520,
+   "yoy": 0.217,
    "peak_month": "202609",
    "monthly": [
     [
@@ -10859,7 +10859,7 @@
     ],
     [
      "202611",
-     11968
+     12250
     ]
    ],
    "season_ratio": 0.58,
@@ -10871,8 +10871,8 @@
    "article": "Grandfather",
    "url": "https://en.wikipedia.org/wiki/Grandfather",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grandfather/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 207,
-   "yoy": -0.022,
+   "avg_monthly_12m": 208,
+   "yoy": -0.02,
    "peak_month": "202512",
    "monthly": [
     [
@@ -10969,121 +10969,11 @@
     ],
     [
      "202611",
-     142
+     147
     ]
    ],
-   "season_ratio": 1.42,
-   "score": 0.211
-  },
-  {
-   "category": "hobbies",
-   "niche": "mountain biking",
-   "article": "Mountain_biking",
-   "url": "https://en.wikipedia.org/wiki/Mountain_biking",
-   "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Mountain_biking/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 4104,
-   "yoy": -0.164,
-   "peak_month": "202605",
-   "monthly": [
-    [
-     "202412",
-     5436
-    ],
-    [
-     "202501",
-     5138
-    ],
-    [
-     "202502",
-     4575
-    ],
-    [
-     "202503",
-     5298
-    ],
-    [
-     "202504",
-     4692
-    ],
-    [
-     "202505",
-     5259
-    ],
-    [
-     "202506",
-     4662
-    ],
-    [
-     "202507",
-     4458
-    ],
-    [
-     "202508",
-     5045
-    ],
-    [
-     "202509",
-     4461
-    ],
-    [
-     "202510",
-     5428
-    ],
-    [
-     "202511",
-     4476
-    ],
-    [
-     "202512",
-     3858
-    ],
-    [
-     "202601",
-     3947
-    ],
-    [
-     "202602",
-     4329
-    ],
-    [
-     "202603",
-     5172
-    ],
-    [
-     "202604",
-     5182
-    ],
-    [
-     "202605",
-     5409
-    ],
-    [
-     "202606",
-     3928
-    ],
-    [
-     "202607",
-     3942
-    ],
-    [
-     "202608",
-     3853
-    ],
-    [
-     "202609",
-     3706
-    ],
-    [
-     "202610",
-     3188
-    ],
-    [
-     "202611",
-     2740
-    ]
-   ],
-   "season_ratio": 0.99,
-   "score": 0.208
+   "season_ratio": 1.41,
+   "score": 0.21
   },
   {
    "category": "hobbies",
@@ -11091,8 +10981,8 @@
    "article": "Cycling",
    "url": "https://en.wikipedia.org/wiki/Cycling",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Cycling/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 7797,
-   "yoy": 0.319,
+   "avg_monthly_12m": 7811,
+   "yoy": 0.322,
    "peak_month": "202610",
    "monthly": [
     [
@@ -11189,10 +11079,120 @@
     ],
     [
      "202611",
-     5590
+     5752
     ]
    ],
    "season_ratio": 0.71,
+   "score": 0.206
+  },
+  {
+   "category": "hobbies",
+   "niche": "mountain biking",
+   "article": "Mountain_biking",
+   "url": "https://en.wikipedia.org/wiki/Mountain_biking",
+   "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Mountain_biking/monthly/2024110100/2026113000",
+   "avg_monthly_12m": 4113,
+   "yoy": -0.162,
+   "peak_month": "202605",
+   "monthly": [
+    [
+     "202412",
+     5436
+    ],
+    [
+     "202501",
+     5138
+    ],
+    [
+     "202502",
+     4575
+    ],
+    [
+     "202503",
+     5298
+    ],
+    [
+     "202504",
+     4692
+    ],
+    [
+     "202505",
+     5259
+    ],
+    [
+     "202506",
+     4662
+    ],
+    [
+     "202507",
+     4458
+    ],
+    [
+     "202508",
+     5045
+    ],
+    [
+     "202509",
+     4461
+    ],
+    [
+     "202510",
+     5428
+    ],
+    [
+     "202511",
+     4476
+    ],
+    [
+     "202512",
+     3858
+    ],
+    [
+     "202601",
+     3947
+    ],
+    [
+     "202602",
+     4329
+    ],
+    [
+     "202603",
+     5172
+    ],
+    [
+     "202604",
+     5182
+    ],
+    [
+     "202605",
+     5409
+    ],
+    [
+     "202606",
+     3928
+    ],
+    [
+     "202607",
+     3942
+    ],
+    [
+     "202608",
+     3853
+    ],
+    [
+     "202609",
+     3706
+    ],
+    [
+     "202610",
+     3188
+    ],
+    [
+     "202611",
+     2847
+    ]
+   ],
+   "season_ratio": 0.98,
    "score": 0.206
   },
   {
@@ -11201,8 +11201,8 @@
    "article": "Gigi",
    "url": "https://en.wikipedia.org/wiki/Gigi",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Gigi/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 1346,
-   "yoy": 0.652,
+   "avg_monthly_12m": 1349,
+   "yoy": 0.655,
    "peak_month": "202605",
    "monthly": [
     [
@@ -11299,7 +11299,7 @@
     ],
     [
      "202611",
-     699
+     728
     ]
    ],
    "season_ratio": 0.53,
@@ -11311,8 +11311,8 @@
    "article": "Physical_therapist",
    "url": "https://en.wikipedia.org/wiki/Physical_therapist",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Physical_therapist/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 383,
-   "yoy": -0.018,
+   "avg_monthly_12m": 384,
+   "yoy": -0.016,
    "peak_month": "202601",
    "monthly": [
     [
@@ -11409,7 +11409,7 @@
     ],
     [
      "202611",
-     295
+     307
     ]
    ],
    "season_ratio": 1.07,
@@ -11421,8 +11421,8 @@
    "article": "Kayaking",
    "url": "https://en.wikipedia.org/wiki/Kayaking",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Kayaking/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 2880,
-   "yoy": -0.36,
+   "avg_monthly_12m": 2890,
+   "yoy": -0.358,
    "peak_month": "202608",
    "monthly": [
     [
@@ -11519,7 +11519,7 @@
     ],
     [
      "202611",
-     3070
+     3186
     ]
    ],
    "season_ratio": 0.98,
@@ -11531,8 +11531,8 @@
    "article": "Siblings_Day",
    "url": "https://en.wikipedia.org/wiki/Siblings_Day",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Siblings_Day/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 5964,
-   "yoy": -0.335,
+   "avg_monthly_12m": 5969,
+   "yoy": -0.334,
    "peak_month": "202604",
    "monthly": [
     [
@@ -11629,7 +11629,7 @@
     ],
     [
      "202611",
-     1252
+     1314
     ]
    ],
    "season_ratio": 0.5,
@@ -11641,8 +11641,8 @@
    "article": "St._Patrick's_Day",
    "url": "https://en.wikipedia.org/wiki/St._Patrick's_Day",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/St._Patrick's_Day/monthly/2024110100/2026113000",
-   "avg_monthly_12m": 787,
-   "yoy": -0.25,
+   "avg_monthly_12m": 788,
+   "yoy": -0.249,
    "peak_month": "202603",
    "monthly": [
     [
@@ -11739,7 +11739,7 @@
     ],
     [
      "202611",
-     510
+     520
     ]
    ],
    "season_ratio": 1.03,
@@ -11752,7 +11752,7 @@
    "url": "https://en.wikipedia.org/wiki/Leap_Day",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Leap_Day/monthly/2024110100/2026113000",
    "avg_monthly_12m": 138,
-   "yoy": -0.05,
+   "yoy": -0.048,
    "peak_month": "202512",
    "monthly": [
     [
@@ -11849,7 +11849,7 @@
     ],
     [
      "202611",
-     63
+     68
     ]
    ],
    "season_ratio": 2.0,
@@ -11862,7 +11862,7 @@
    "url": "https://en.wikipedia.org/wiki/Vet_tech",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Vet_tech/monthly/2024110100/2026113000",
    "avg_monthly_12m": 34,
-   "yoy": 0.813,
+   "yoy": 0.822,
    "peak_month": "202610",
    "monthly": [
     [
@@ -11959,7 +11959,7 @@
     ],
     [
      "202611",
-     86
+     88
     ]
    ],
    "season_ratio": 0.5,
@@ -11972,7 +11972,7 @@
    "url": "https://en.wikipedia.org/wiki/Graduation_ceremony",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Graduation_ceremony/monthly/2024110100/2026113000",
    "avg_monthly_12m": 65,
-   "yoy": -0.593,
+   "yoy": -0.592,
    "peak_month": "202605",
    "monthly": [
     [
@@ -12069,7 +12069,7 @@
     ],
     [
      "202611",
-     37
+     39
     ]
    ],
    "season_ratio": 0.85,
@@ -12082,7 +12082,7 @@
    "url": "https://en.wikipedia.org/wiki/Teacher_Appreciation_Week",
    "api": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Teacher_Appreciation_Week/monthly/2024110100/2026113000",
    "avg_monthly_12m": 10,
-   "yoy": -0.269,
+   "yoy": -0.263,
    "peak_month": "202605",
    "monthly": [
     [
@@ -12179,7 +12179,7 @@
     ],
     [
      "202611",
-     6
+     7
     ]
    ],
    "season_ratio": 0.5,
@@ -12277,7 +12277,7 @@
    "Etsy Open API findAllListingsActive (real live competitor prices) \u2014 needs Etsy key",
    "eBay Browse API (sold-price ranges) \u2014 needs eBay key"
   ],
-  "age_days": 52,
+  "age_days": 53,
   "stale": false
  }
 }
